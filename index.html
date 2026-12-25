@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Trochę o mnie — osobisty dziennik Amelii</title>
-  <meta name="description" content="Trochę o mnie to osobisty dziennik Amelii — zapiski o codzienności, uważności, książkach i życiu we własnym tempie. Zapisz się na list.">
+  <title>Trochę o mnie — Newsletter Autorski Amelii</title>
+  <meta name="description" content="Trochę o mnie to bezpłatny newsletter autorski Amelii o uważnej codzienności, książkach, fotografii i życiu we własnym tempie. Nowy list co dwa tygodnie.">
   <link rel="canonical" href="https://trocheomnie.com/">
-  <meta property="og:title" content="Trochę o mnie — osobisty dziennik Amelii">
-  <meta property="og:description" content="Zapiski o codzienności, uważności i życiu we własnym tempie.">
+  <meta property="og:title" content="Trochę o mnie — Newsletter Autorski Amelii">
+  <meta property="og:description" content="Cotygodniowe, kameralne listy o uważnym życiu, książkach i drobnych radościach codzienności.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://trocheomnie.com/">
   <meta property="og:site_name" content="Trochę o mnie">
@@ -23,7 +23,7 @@
 
 <header class="site-head">
   <div class="wrap">
-    <a class="brand" href="index.html">trochę o mnie<span class="dot">.</span> <small>dziennik amelii</small></a>
+    <a class="brand" href="index.html">trochę o mnie<span class="dot">.</span> <small>newsletter autorski</small></a>
     <nav class="nav" aria-label="Menu główne">
       <a href="index.html" aria-current="page">Start</a>
       <a href="o-mnie.html">O mnie</a>
@@ -37,12 +37,17 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <span class="eyebrow">Osobisty dziennik</span>
-        <h1>Trochę o mnie, <em>trochę o wszystkim.</em></h1>
-        <p class="lead">Cześć, jestem Amelia. Piszę o tym, czego uczę się codziennie: o porankach bez pośpiechu, książkach, które zostają w głowie, i o sztuce robienia trochę mniej — ale z większą uwagą.</p>
+        <span class="eyebrow">Bezpłatny newsletter · 0 zł</span>
+        <h1>Listy o uważnej codzienności i <em>życiu we własnym tempie.</em></h1>
+        <p class="lead">Cześć, nazywam się Amelia. W autorskim cyklu <strong>„Trochę o mnie”</strong> co dwa tygodnie wysyłam jeden spokojny, dopracowany list: bez algorytmicznego pośpiechu, krzykliwych nagłówków i powierzchownych porad. Piszę o rytuałach dnia codziennego, książkach, fotografii i kulisach życia we własnym tempie.</p>
         <div class="hero-actions">
-          <a class="btn" href="archiwum.html">Przeczytaj wpisy</a>
-          <a class="btn ghost" href="o-mnie.html">Poznajmy się</a>
+          <a class="btn" href="#zapis">Dołącz do czytelników</a>
+          <a class="btn ghost" href="archiwum.html">Przeczytaj ostatnie listy</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>3</b><span>pełne listy w archiwum</span></div>
+          <div class="stat"><b>4 min</b><span>średni czas lektury</span></div>
+          <div class="stat"><b>100%</b><span>treści bez reklam i spamu</span></div>
         </div>
       </div>
       <aside class="hero-card" aria-label="Notatka od Amelii">
@@ -53,14 +58,98 @@
     </div>
   </section>
 
+  <section id="zapis">
+    <div class="wrap">
+      <div class="newsletter">
+        <div class="newsletter-grid">
+          <div>
+            <span class="eyebrow">Zapisz się na list</span>
+            <h2>Nowy list co dwa tygodnie w Twojej skrzynce</h2>
+            <p>Podaj swoje imię oraz adres e-mail. Zaraz po zapisie wyślę Ci najnowszy numer oraz dostęp do archiwum. Zero spamu, rezygnacja jednym kliknięciem.</p>
+            <p class="form-note">Weryfikacja Double Opt-In · 100% bezpłatnie · Bez reklam</p>
+          </div>
+          <form class="form-row" id="newsletter-form" novalidate>
+            <div class="field">
+              <label for="imie">Twoje imię</label>
+              <input id="imie" name="imie" type="text" autocomplete="given-name" placeholder="np. Ola" required>
+            </div>
+            <div class="field">
+              <label for="email">Adres e-mail</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="ola@example.com" required>
+            </div>
+            <label class="check"><input type="checkbox" id="zgoda" required> Zgadzam się na otrzymywanie listu i przetwarzanie moich danych zgodnie z <a href="polityka-prywatnosci.html">polityką prywatności</a>.</label>
+            <button class="btn" type="submit">Zapisz się bezpłatnie</button>
+            <div class="form-note">Zero spamu · Rezygnacja w każdej chwili</div>
+            <div class="form-ok" id="form-ok">Dziękuję! Sprawdź skrzynkę — czeka tam wiadomość od Amelii.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">Stałe rubryki</div>
+          <h2>Co dokładnie znajdziesz w środku każdego listu?</h2>
+        </div>
+      </div>
+      <div class="pillars">
+        <div class="pillar">
+          <div class="num">01</div>
+          <h3>Esej o codzienności</h3>
+          <p>Krótkie obserwacje o porankach, nawykach i przestrzeni wokół siebie — bez presji perfekcjonizmu.</p>
+        </div>
+        <div class="pillar">
+          <div class="num">02</div>
+          <h3>Kadry i światło</h3>
+          <p>Drobne wskazówki o fotografii z telefonu: naturalne światło, kompozycja i patrzenie uważniej na zwykłe miejsca.</p>
+        </div>
+        <div class="pillar">
+          <div class="num">03</div>
+          <h3>Trzy rekomendacje</h3>
+          <p>Jeden dobry reportaż lub powieść, jeden kameralny film albo podcast i jedno miejsce, które warto odwiedzić bez tłumów.</p>
+        </div>
+        <div class="pillar">
+          <div class="num">04</div>
+          <h3>Pytanie tygodnia</h3>
+          <p>Otwarte pytanie do przemyślenia przy herbacie — coś, co zostaje w głowie na dłużej niż jeden wieczór.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sample">
+        <div>
+          <span class="eyebrow">Zajrzyj do skrzynki</span>
+          <h2>Tak wygląda przykładowy list</h2>
+          <p class="lead" style="font-size:17px;">Zanim zostawisz swój adres e-mail, sprawdź, czy odpowiada Ci mój styl pisania. Każdy list to jeden starannie dopracowany tekst na kilkanaście akapitów.</p>
+          <a class="btn ghost" href="poranek-bez-telefonu.html" style="margin-top:12px;">Przeczytaj pełny list →</a>
+        </div>
+        <div class="sample-card">
+          <div class="row"><strong>Od:</strong> Amelia &lt;kontakt@trocheomnie.com&gt;</div>
+          <div class="row"><strong>Temat:</strong> List #01 — Dlaczego przestałam planować każdą godzinę weekendu</div>
+          <div class="row"><strong>Wysłano:</strong> 12 grudnia · Czas czytania: 5 minut</div>
+          <h3>Poranek bez telefonu</h3>
+          <p>Przez długi czas mój weekend wyglądał identycznie jak poniedziałek: notatnik, lista zadań, wszystko rozpisane co do kwadransa. W niedzielę wieczorem miałam odhaczone wszystkie punkty — i byłam bardziej zmęczona niż w piątek.</p>
+          <p>Dopiero jesienią spróbowałam czegoś zupełnie innego: w każdy weekend zostawiam jedno pełne popołudnie zupełnie puste w kalendarzu...</p>
+          <p style="margin-bottom:0;"><a href="poranek-bez-telefonu.html"><strong>Czytaj pełny list →</strong></a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="wpisy">
     <div class="wrap">
       <div class="section-head">
         <div>
-          <div class="kicker">Ostatnio na blogu</div>
-          <h2>Świeże zapiski</h2>
+          <div class="kicker">Archiwum listów</div>
+          <h2>Ostatnie wydania</h2>
         </div>
-        <a href="archiwum.html" style="font-size:14px;font-weight:600;">Wszystkie wpisy →</a>
+        <a href="archiwum.html" style="font-size:14px;font-weight:600;">Wszystkie listy →</a>
       </div>
       <div class="posts">
         <a class="post-card" href="poranek-bez-telefonu.html">
@@ -78,9 +167,37 @@
         <a class="post-card" href="trzy-ksiazki-na-jesien.html">
           <div class="meta"><span class="tag">Lektury</span><span>·</span><span>4 min</span></div>
           <h3>Trzy książki, do których wracam jesienią</h3>
-          <p>Nie nowości — raczej stare, dobrzy znajomi. O lekturach, które na nowo ustawiają mi głowę na właściwe miejsce.</p>
+          <p>Nie nowości — raczej starzy dobrzy znajomi. O lekturach, które na nowo ustawiają mi głowę na właściwe miejsce.</p>
           <span class="more">Czytaj dalej →</span>
         </a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="kicker">Przejrzyste zasady</div>
+          <h2>Jak działa zapis krok po kroku?</h2>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">01</div>
+          <h3>Wpisujesz imię i e-mail</h3>
+          <p>Wypełnienie formularza zajmuje kilkanaście sekund. Nie zbieram numerów telefonu ani zbędnych danych.</p>
+        </div>
+        <div class="step">
+          <div class="num">02</div>
+          <h3>Potwierdzasz adres</h3>
+          <p>Na Twoją skrzynkę trafia wiadomość z linkiem aktywacyjnym. Klikasz raz, aby potwierdzić, że adres należy do Ciebie.</p>
+        </div>
+        <div class="step">
+          <div class="num">03</div>
+          <h3>Czytasz nowy list</h3>
+          <p>W stopce każdej wiadomości znajdziesz aktywny link do natychmiastowego wypisu. Bez pytań i bez formalności.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -90,39 +207,82 @@
       <div class="about-strip">
         <img class="avatar" src="assets/avatar.jpg" alt="Amelia">
         <div>
-          <div class="kicker" style="font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:8px;">Kim jestem</div>
-          <h2>Trochę o mnie</h2>
-          <p>Piszę, gotuję, zbieram słowa i zdjęcia z codziennych spacerów. Cenię poranne światło, dobre pytania i długie rozmowy przy kawie. Ten dziennik to miejsce, w którym myślę na głos — bez pośpiechu.</p>
-          <a class="btn ghost" href="o-mnie.html">Więcej o mnie</a>
+          <div class="kicker" style="font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:8px;">O autorce</div>
+          <h2>Dlaczego stworzyłam „Trochę o mnie”</h2>
+          <p>Media społecznościowe przyzwyczaiły nas do kilkusekundowych wycinków rzeczywistości. Brakowało mi spokojnej przestrzeni, w której można rozwinąć myśl w pełnych akapitach — opowiedzieć o przeczytanej książce, podzielić się drobną obserwacją czy zapisać wnioski z codzienności bez walki o zasięgi.</p>
+          <p>Stąd wzięło się <strong>„Trochę o mnie”</strong> — kameralny newsletter pisany od jednej osoby do jednej osoby po drugiej stronie ekranu. Każdy list piszę samodzielnie i osobiście odpisuję na wiadomości czytelników.</p>
+          <a class="btn ghost" href="o-mnie.html">Więcej o mnie i kontakt →</a>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="zapis">
+  <section>
     <div class="wrap">
-      <div class="newsletter">
-        <div class="newsletter-grid">
-          <div>
-            <span class="eyebrow">List od Amelii</span>
-            <h2>Co dwa tygodnie, spokojny list w Twojej skrzynce</h2>
-            <p>Krótki przegląd tego, co napisałam i nad czym myślę. Bez spamu, bez presji — zawsze z możliwością wypisu jednym kliknięciem.</p>
-          </div>
-          <form class="form-row" id="newsletter-form" novalidate>
-            <div class="field">
-              <label for="imie">Twoje imię</label>
-              <input id="imie" name="imie" type="text" autocomplete="given-name" placeholder="np. Ola" required>
-            </div>
-            <div class="field">
-              <label for="email">Adres e-mail</label>
-              <input id="email" name="email" type="email" autocomplete="email" placeholder="ola@example.com" required>
-            </div>
-            <label class="check"><input type="checkbox" id="zgoda" required> Zgadzam się na otrzymywanie listu i przetwarzanie moich danych zgodnie z <a href="polityka-prywatnosci.html">polityką prywatności</a>.</label>
-            <button class="btn" type="submit">Zapisz mnie</button>
-            <div class="form-note">Zero spamu · Rezygnacja w każdej chwili</div>
-            <div class="form-ok" id="form-ok">Dziękuję! Sprawdź skrzynkę — czeka tam wiadomość od Amelii.</div>
-          </form>
+      <div class="section-head">
+        <div>
+          <div class="kicker">Głosy czytelników</div>
+          <h2>Dlaczego listy zostają w skrzynce na dłużej</h2>
         </div>
+      </div>
+      <div class="quotes">
+        <div class="quote">
+          <p>„Jeden z niewielu newsletterów, których nie archiwizuję bez czytania. Zero lania wody — same życiowe, dobrze napisane obserwacje i świetne polecenia książkowe.”</p>
+          <div class="who">— Tomasz K., architekt</div>
+        </div>
+        <div class="quote">
+          <p>„Zaczęłam czytać dla klimatu i spokojnego tonu — jak wiadomość od dobrej znajomej. Zostałam na dłużej.”</p>
+          <div class="who">— Karolina M., projektantka</div>
+        </div>
+        <div class="quote">
+          <p>„Krótko, konkretnie i z klasą. Po liście o porankach bez telefonu faktycznie odłożyłem słuchawkę na półkę i różnica jest kolosalna.”</p>
+          <div class="who">— Paweł W., programista</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap narrow">
+      <div class="section-head">
+        <div>
+          <div class="kicker">Pytania i odpowiedzi</div>
+          <h2>Najczęstsze pytania o newsletter</h2>
+        </div>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Czy zapis jest płatny?</summary>
+          <p>Nie. Zapis oraz otrzymywanie wszystkich listów wraz z dostępem do archiwum są w 100% bezpłatne. Nie pobieram żadnych opłat ani nie wymagam danych płatniczych.</p>
+        </details>
+        <details>
+          <summary>Jak często przychodzą wiadomości?</summary>
+          <p>Jeden list co dwa tygodnie, zawsze w spokojnym, wieczornym momencie. Czasem częściej — jeśli mam dodatkową polecajkę, ale nigdy częściej niż raz w tygodniu.</p>
+        </details>
+        <details>
+          <summary>Na czym polega potwierdzenie zapisu?</summary>
+          <p>Po zapisie dostaniesz wiadomość z linkiem aktywacyjnym. Kliknięcie go potwierdza, że adres należy do Ciebie (Double Opt-In).</p>
+        </details>
+        <details>
+          <summary>Jak mogę zrezygnować z subskrypcji?</summary>
+          <p>W stopce każdego listu znajduje się aktywny link „Wypisz się”. Kliknięcie wystarczy — nic nie trzeba uzasadniać.</p>
+        </details>
+        <details>
+          <summary>Co zrobić, jeśli list nie dotarł?</summary>
+          <p>Sprawdź zakładki „Oferty”, „Powiadomienia” lub folder „Spam” i przenieś wiadomość do głównej skrzynki. W razie trudności napisz na <a href="mailto:kontakt@trocheomnie.com">kontakt@trocheomnie.com</a>.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="newsletter" style="text-align:center;">
+        <span class="eyebrow" style="justify-content:center;">Dołącz do czytelników</span>
+        <h2>Sprawdź najbliższy list w swojej skrzynce</h2>
+        <p style="max-width:36em;margin:0 auto 22px;">Cztery minuty spokojnej lektury raz na dwa tygodnie. Bezpłatnie i z możliwością wypisania się w każdej chwili.</p>
+        <a class="btn" href="#zapis">Zapisz się teraz</a>
+        <a class="btn ghost" href="archiwum.html" style="margin-left:8px;">Przeglądaj archiwum</a>
       </div>
     </div>
   </section>
